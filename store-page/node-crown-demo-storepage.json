@@ -156,11 +156,11 @@
 			"app[content][sysreqs][windows][min][graphics]": ""
 		},
 		"schinese": {
-			"app[content][about]": "",
-			"app[content][short_description]": "",
-			"app[content][sysreqs][windows][min][osversion]": "",
-			"app[content][sysreqs][windows][min][processor]": "",
-			"app[content][sysreqs][windows][min][graphics]": ""
+			"app[content][about]": "[p][b]从 3 个节点中选 1 个放下，找出最佳搭配，构筑你的王国，赢得胜利！[/b][/p][p][img src=&quot;{STEAM_APP_IMAGE}/extras/node-crown-gif&quot;][/img][/p][h2]完整版游戏内容[/h2][list][*][p]约 500 种节点，能力各异，并能影响其他节点。你可以运用丰富有趣的机制，探索新的构筑。[/p][/*][/list][list][*][p]15 种主题王冠，带来各有侧重的“阵营”玩法。每种王冠都设有多个难度逐步提升的阶段，还能为其他王冠解锁新机制与新节点。[/p][/*][*][p]50 余件遗物，为你提供各式被动加成。随着王冠各阶段的推进逐步解锁，可在每次挑战开始前选择。[/p][/*][*][p]影响挑战进程的局内事件。[/p][/*][*][p]一段伴随游玩过程的轻量侦探故事。[/p][/*][*][p]局外升级：使用游戏中获得的“水晶”，以节点组为单位进行升级。[/p][/*][*][p]完成主线剧情后，还可继续挑战无限阶段。[/p][/*][*][p]很高的重玩价值！[/p][/*][/list][h2]试玩版内容[/h2][p]15 种主题王冠中，试玩版可体验 3 种。相关剧情、遗物、节点等内容也全部开放。[/p]",
+			"app[content][short_description]": "《节点王冠》是主打节点式王国构筑的轻度肉鸽（Roguelite）游戏。\r\n单局节奏轻快、值得反复游玩，拥有深度联动体系、上百种功能节点与丰富构筑流派，每一局都能带来独一无二的体验 —— 所有精彩尽在此处！祝你游玩愉快！",
+			"app[content][sysreqs][windows][min][osversion]": "Windows 7 及以上",
+			"app[content][sysreqs][windows][min][processor]": "Intel Core 2 Duo E6320（2*1866）或同等性能的处理器（不支持 ARM）",
+			"app[content][sysreqs][windows][min][graphics]": "GeForce 7600 GS（512MB 显存）或同等性能显卡"
 		},
 		"latam": {
 			"app[content][about]": "",
